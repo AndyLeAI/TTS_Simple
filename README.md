@@ -2,3 +2,4 @@ Tải thư mục models này thay cho thư mục models trên repo: https://driv
 
 Chạy lệnh: Python app.py trên Cmd của Windows
 yêu cầu: Cài đặt Python 3.12.10 vào hệ thống máy của bạn. 
+Cài đặt các thư viện python nếu bạn thiếu : Pip instal {tên thư viện}
